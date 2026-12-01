@@ -14,3 +14,6 @@ A configurable MATLAB/Simulink framework for robotic manipulator control and sim
 - Velocity and torque safety supervision
 - Kinematic simulation and visualization
 - Data recording and hardware interface integration
+
+
+Mapled-Klj — collaborator
