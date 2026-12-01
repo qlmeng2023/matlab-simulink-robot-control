@@ -1,0 +1,432 @@
+{
+  "schema_version": 9,
+  "RobotModelConfig": {
+    "description_folder": "RobotDescription/Tianji_Marvin_M6CCS"
+  },
+  "RealTimeTargetConfig": {
+    "target_ip": "192.168.157.10",
+    "connection_type": "ethernet"
+  },
+  "Ts": 0.001,
+  "DataRecorderConfig": {
+    "output_directory": "DataRecorder/Data",
+    "scope_number": 1,
+    "buffer_samples": 4096,
+    "decimation": 1,
+    "write_size_bytes": 65536
+  },
+  "IKConfig": {
+    "velocity_unit": "deg/s",
+    "chains": [
+      {
+        "name": "left_arm",
+        "joints_name": [
+          "Joint1_L",
+          "Joint2_L",
+          "Joint3_L",
+          "Joint4_L",
+          "Joint5_L",
+          "Joint6_L",
+          "Joint7_L"
+        ],
+        "rest_j_pos": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "joint_velocity_limit": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        "safety_velocity_limit": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        "ee_link_name": "TCP_Link_L",
+        "base_link_name": "Link_Base"
+      },
+      {
+        "name": "right_arm",
+        "joints_name": [
+          "Joint1_R",
+          "Joint2_R",
+          "Joint3_R",
+          "Joint4_R",
+          "Joint5_R",
+          "Joint6_R",
+          "Joint7_R"
+        ],
+        "rest_j_pos": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "joint_velocity_limit": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        "safety_velocity_limit": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        "ee_link_name": "TCP_Link_R",
+        "base_link_name": "Link_Base"
+      }
+    ]
+  },
+  "ControllerConfig": {
+    "trajectory_files": {
+      "joint": "JointLinearPlanner.m",
+      "cartesian": "CartesianLineTrajectory.m",
+      "excitation": "ExcitationTrajectory.m"
+    },
+    "cartesian_linear_velocity": 0.1,
+    "cartesian_angular_velocity_deg_s": 30,
+    "dynamics_file": "Controller/DynamicsParameters.mat",
+    "cst": {
+      "transition_time": 2,
+      "mode_timeout": 2,
+      "joint_parameters": [
+        {
+          "joint_name": "Joint1_L",
+          "Kp": 0,
+          "Kd": 2,
+          "torque_limit": 35,
+          "torque_rate_limit": 10,
+          "impedance_torque_limit": 20
+        },
+        {
+          "joint_name": "Joint2_L",
+          "Kp": 0,
+          "Kd": 2,
+          "torque_limit": 35,
+          "torque_rate_limit": 10,
+          "impedance_torque_limit": 20
+        },
+        {
+          "joint_name": "Joint3_L",
+          "Kp": 0,
+          "Kd": 1.5,
+          "torque_limit": 18,
+          "torque_rate_limit": 8,
+          "impedance_torque_limit": 12
+        },
+        {
+          "joint_name": "Joint4_L",
+          "Kp": 0,
+          "Kd": 1.5,
+          "torque_limit": 18,
+          "torque_rate_limit": 8,
+          "impedance_torque_limit": 12
+        },
+        {
+          "joint_name": "Joint5_L",
+          "Kp": 0,
+          "Kd": 1,
+          "torque_limit": 10.355112131820267,
+          "torque_rate_limit": 4,
+          "impedance_torque_limit": 6
+        },
+        {
+          "joint_name": "Joint6_L",
+          "Kp": 0,
+          "Kd": 0.6,
+          "torque_limit": 14.400180290257234,
+          "torque_rate_limit": 4,
+          "impedance_torque_limit": 6
+        },
+        {
+          "joint_name": "Joint7_L",
+          "Kp": 0,
+          "Kd": 0.4,
+          "torque_limit": 6.4649307021815305,
+          "torque_rate_limit": 3,
+          "impedance_torque_limit": 4
+        },
+        {
+          "joint_name": "Joint1_R",
+          "Kp": 0,
+          "Kd": 2,
+          "torque_limit": 35,
+          "torque_rate_limit": 10,
+          "impedance_torque_limit": 20
+        },
+        {
+          "joint_name": "Joint2_R",
+          "Kp": 0,
+          "Kd": 2,
+          "torque_limit": 35,
+          "torque_rate_limit": 10,
+          "impedance_torque_limit": 20
+        },
+        {
+          "joint_name": "Joint3_R",
+          "Kp": 0,
+          "Kd": 1.5,
+          "torque_limit": 18,
+          "torque_rate_limit": 8,
+          "impedance_torque_limit": 12
+        },
+        {
+          "joint_name": "Joint4_R",
+          "Kp": 0,
+          "Kd": 1.5,
+          "torque_limit": 18,
+          "torque_rate_limit": 8,
+          "impedance_torque_limit": 12
+        },
+        {
+          "joint_name": "Joint5_R",
+          "Kp": 0,
+          "Kd": 1,
+          "torque_limit": 16.988727855899334,
+          "torque_rate_limit": 4,
+          "impedance_torque_limit": 6
+        },
+        {
+          "joint_name": "Joint6_R",
+          "Kp": 0,
+          "Kd": 0.6,
+          "torque_limit": 13.82575640462698,
+          "torque_rate_limit": 4,
+          "impedance_torque_limit": 6
+        },
+        {
+          "joint_name": "Joint7_R",
+          "Kp": 0,
+          "Kd": 0.4,
+          "torque_limit": 7.046093915222645,
+          "torque_rate_limit": 3,
+          "impedance_torque_limit": 4
+        }
+      ]
+    }
+  },
+  "HardwareConfig": {
+    "fault_reset_hold_time": 0.5,
+    "operation_modes": {
+      "CSP": 8,
+      "CST": 10
+    },
+    "masters": [
+      {
+        "name": "left_master",
+        "eni_file": "Initialization/HardwareInit/ENI/JMDT_RealLeft.xml",
+        "device_id": 0,
+        "pci_bus": 5,
+        "pci_slot": 0,
+        "pci_function": 0,
+        "sample_time": 0.001,
+        "dc_enabled": true,
+        "dc_mode": 1
+      },
+      {
+        "name": "right_master",
+        "eni_file": "Initialization/HardwareInit/ENI/JMDT_RealRight.xml",
+        "device_id": 1,
+        "pci_bus": 6,
+        "pci_slot": 0,
+        "pci_function": 0,
+        "sample_time": 0.001,
+        "dc_enabled": true,
+        "dc_mode": 1
+      }
+    ],
+    "pdo_names": {
+      "status_word": "Status Word",
+      "error_code": "Error Code",
+      "control_word": "Control Word",
+      "mode_command": "Modes of operation",
+      "mode_display": "Mode of Operation Display",
+      "target_position": "Target Position",
+      "target_torque": "Target Torque",
+      "position_actual": "Position Actual Value",
+      "velocity_actual": "Velocity Actual Value",
+      "torque_actual": "Torque Actual Value"
+    },
+    "axes": [
+      {
+        "joint_name": "Joint1_L",
+        "master": "left_master",
+        "slave_name": "SubDevice_1001 [CoolDrive JMDT]",
+        "driver_id": 1001,
+        "motor_encoder_bits": 20,
+        "gear_ratio": 120,
+        "motor_direction": 1,
+        "zero_offset_count": 304,
+        "torque_units_per_nm": 9.81529034
+      },
+      {
+        "joint_name": "Joint2_L",
+        "master": "left_master",
+        "slave_name": "SubDevice_1002 [CoolDrive JMDT]",
+        "driver_id": 1002,
+        "motor_encoder_bits": 20,
+        "gear_ratio": 120,
+        "motor_direction": 1,
+        "zero_offset_count": -6,
+        "torque_units_per_nm": 9.39276776
+      },
+      {
+        "joint_name": "Joint3_L",
+        "master": "left_master",
+        "slave_name": "SubDevice_1003 [CoolDrive JMDT]",
+        "driver_id": 1003,
+        "motor_encoder_bits": 20,
+        "gear_ratio": 50,
+        "motor_direction": 1,
+        "zero_offset_count": -26,
+        "torque_units_per_nm": 16.3790357
+      },
+      {
+        "joint_name": "Joint4_L",
+        "master": "left_master",
+        "slave_name": "SubDevice_1004 [CoolDrive JMDT]",
+        "driver_id": 1004,
+        "motor_encoder_bits": 20,
+        "gear_ratio": 50,
+        "motor_direction": 1,
+        "zero_offset_count": 65,
+        "torque_units_per_nm": 16.4389257
+      },
+      {
+        "joint_name": "Joint5_L",
+        "master": "left_master",
+        "slave_name": "SubDevice_1005 [CoolDrive JMDT]",
+        "driver_id": 1005,
+        "motor_encoder_bits": 20,
+        "gear_ratio": 50,
+        "motor_direction": 1,
+        "zero_offset_count": 35,
+        "torque_units_per_nm": 38.6282635
+      },
+      {
+        "joint_name": "Joint6_L",
+        "master": "left_master",
+        "slave_name": "SubDevice_1006 [CoolDrive JMDT]",
+        "driver_id": 1006,
+        "motor_encoder_bits": 20,
+        "gear_ratio": 50,
+        "motor_direction": -1,
+        "zero_offset_count": 83,
+        "torque_units_per_nm": -27.77743
+      },
+      {
+        "joint_name": "Joint7_L",
+        "master": "left_master",
+        "slave_name": "SubDevice_1007 [CoolDrive JMDT]",
+        "driver_id": 1007,
+        "motor_encoder_bits": 20,
+        "gear_ratio": 50,
+        "motor_direction": 1,
+        "zero_offset_count": 16,
+        "torque_units_per_nm": 61.8722796
+      },
+      {
+        "joint_name": "Joint1_R",
+        "master": "right_master",
+        "slave_name": "SubDevice_1001 [CoolDrive JMDT]",
+        "driver_id": 1001,
+        "motor_encoder_bits": 20,
+        "gear_ratio": 120,
+        "motor_direction": 1,
+        "zero_offset_count": 304,
+        "torque_units_per_nm": 10.112477
+      },
+      {
+        "joint_name": "Joint2_R",
+        "master": "right_master",
+        "slave_name": "SubDevice_1002 [CoolDrive JMDT]",
+        "driver_id": 1002,
+        "motor_encoder_bits": 20,
+        "gear_ratio": 120,
+        "motor_direction": 1,
+        "zero_offset_count": -6,
+        "torque_units_per_nm": 9.7380332
+      },
+      {
+        "joint_name": "Joint3_R",
+        "master": "right_master",
+        "slave_name": "SubDevice_1003 [CoolDrive JMDT]",
+        "driver_id": 1003,
+        "motor_encoder_bits": 20,
+        "gear_ratio": 50,
+        "motor_direction": 1,
+        "zero_offset_count": -26,
+        "torque_units_per_nm": 14.8307557
+      },
+      {
+        "joint_name": "Joint4_R",
+        "master": "right_master",
+        "slave_name": "SubDevice_1004 [CoolDrive JMDT]",
+        "driver_id": 1004,
+        "motor_encoder_bits": 20,
+        "gear_ratio": 50,
+        "motor_direction": 1,
+        "zero_offset_count": 65,
+        "torque_units_per_nm": 15.6580532
+      },
+      {
+        "joint_name": "Joint5_R",
+        "master": "right_master",
+        "slave_name": "SubDevice_1005 [CoolDrive JMDT]",
+        "driver_id": 1005,
+        "motor_encoder_bits": 20,
+        "gear_ratio": 50,
+        "motor_direction": 1,
+        "zero_offset_count": 35,
+        "torque_units_per_nm": 23.5450237
+      },
+      {
+        "joint_name": "Joint6_R",
+        "master": "right_master",
+        "slave_name": "SubDevice_1006 [CoolDrive JMDT]",
+        "driver_id": 1006,
+        "motor_encoder_bits": 20,
+        "gear_ratio": 50,
+        "motor_direction": -1,
+        "zero_offset_count": 83,
+        "torque_units_per_nm": -28.9315093
+      },
+      {
+        "joint_name": "Joint7_R",
+        "master": "right_master",
+        "slave_name": "SubDevice_1007 [CoolDrive JMDT]",
+        "driver_id": 1007,
+        "motor_encoder_bits": 20,
+        "gear_ratio": 50,
+        "motor_direction": 1,
+        "zero_offset_count": 16,
+        "torque_units_per_nm": 56.7690418
+      }
+    ]
+  }
+}
